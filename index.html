@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HealMe — پرونده الکترونیک تخصصی زخم</title>
+<meta name="description" content="HealMe پرونده الکترونیک تخصصی زخم برای کلینیک‌ها، مراکز مراقبت در منزل و بیمارستان‌ها: ارزیابی استاندارد TIMES و BWAT، روند بهبود، مقایسهٔ تصویری جلسات و گزارش‌های حرفه‌ای — روی هر گوشی یا رایانه، بدون نصب اپلیکیشن.">
+<meta name="theme-color" content="#0c1626">
+<link rel="stylesheet" href="assets/css/healme.css">
+<link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body>
+<a class="lp-skip" href="#main">پرش به محتوای اصلی</a>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+ <symbol id="i-logo" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M3 12h18"/></symbol>
+ <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+ <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+ <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+ <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M17 7h4v4"/></symbol>
+ <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14" rx="1"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+ <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+ <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+ <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></symbol>
+ <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6.5L4.5 18a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V3"/><path d="M7 15h10"/></symbol>
+ <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01"/><path d="M15 10h.01"/></symbol>
+ <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20Z"/></symbol>
+</svg>
+
+<header class="lp-nav">
+ <div class="lp-container lp-nav__inner">
+  <a class="lp-brand" href="./" aria-label="HealMe — صفحهٔ اصلی">
+   <span class="lp-brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-logo"/></svg></span>
+   <span>HealMe<small>پروندهٔ الکترونیک تخصصی زخم</small></span>
+  </a>
+  <nav class="lp-nav__links" aria-label="فهرست صفحه">
+   <a href="#features">قابلیت‌ها</a>
+   <a href="#why">چرا HealMe</a>
+   <a href="#trust">امنیت و داده</a>
+   <a href="#faq">پرسش‌ها</a>
+  </nav>
+  <div class="lp-nav__actions">
+   <a class="lp-btn lp-btn--outline" href="#demo"><span class="lp-only-lg">ورود به سامانه</span><span class="lp-only-sm">ورود</span></a>
+   <a class="lp-btn lp-btn--primary" href="#demo"><span class="lp-only-lg">درخواست دمو</span><span class="lp-only-sm">دمو</span></a>
+  </div>
+ </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+ <section class="lp-hero">
+  <div class="lp-container lp-hero__in">
+   <div class="lp-hero__copy">
+    <span class="lp-badge"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> برای کلینیک‌ها، مراکز مراقبت در منزل و بیمارستان‌ها</span>
+    <h1>یک پرونده برای هر زخم؛<br>از پذیرش تا <em>بهبود</em>.</h1>
+    <p class="lp-hero__lead">HealMe پروندهٔ الکترونیک تخصصی زخم است: اسکنر ابعاد زخم با استفاده از برچسب کالیبراسیون، پذیرش و سوابق بیمار، ارزیابی استاندارد TIMES و BWAT و ابزارهای شخصی‌سازی‌شده، ثبت جلسات درمان، روند بهبود با نمودار و مقایسهٔ تصویری، و گزارش حرفه‌ای برای پزشک معالج و بایگانی مرکز — روی هر گوشی یا رایانه، بدون نصب اپلیکیشن.</p>
+    <div class="lp-hero__cta">
+     <a class="lp-btn lp-btn--blue lp-btn--lg" href="#demo">درخواست دمو<svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+     <a class="lp-btn lp-btn--outline lp-btn--lg" href="#demo">دیدن نمونهٔ محصول</a>
+    </div>
+    <p class="lp-hero__fine">
+     <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>بدون نصب اپلیکیشن</span>
+     <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>iPhone و Android</span>
+     <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>هر عدد تا تأیید درمانگر «پیشنهادی» است</span>
+    </p>
+   </div>
+
+   <div class="lp-shot">
+    <div class="lp-shot__win">
+     <div class="lp-shot__bar" aria-hidden="true">
+      <span class="lp-shot__dot"></span><span class="lp-shot__dot"></span><span class="lp-shot__dot"></span>
+      <span class="lp-shot__url">healme.ir</span>
+     </div>
+
+     <div class="lp-shot__body">
+      <div class="lp-shot__patient">
+       <span class="lp-avatar" aria-hidden="true">م</span>
+       <span class="lp-shot__who">
+        <b>مریم احمدی</b>
+        <span>زخم فشاری — پاشنهٔ پای راست</span>
+       </span>
+       <span class="chip chip--g3">گرید ۳</span>
+      </div>
+
+      <figure class="lp-chart">
+       <figcaption class="lp-chart__head">
+        <span class="lp-chart__row"><span>روند مساحت زخم</span><span class="lp-chart__delta">۴۹٪ کاهش</span></span>
+        <span class="lp-chart__row"><span>نرخ بهبود (دو هفته‌ای)</span><span class="lp-chart__delta">۸٪ کاهش</span></span>
+       </figcaption>
+       <svg viewBox="0 0 520 250" role="img" aria-label="نمونهٔ نمودار روند مساحت زخم: کاهش از ۱۵٫۹۶ به ۴٫۴۲ سانتی‌متر مربع در چهار جلسه">
+        <defs>
+         <linearGradient id="lpArea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3b82f6" stop-opacity=".3"/>
+          <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+         </linearGradient>
+        </defs>
+        <line x1="66" y1="34" x2="486" y2="34" stroke="#e9edf4"/>
+        <line x1="66" y1="104" x2="486" y2="104" stroke="#e9edf4"/>
+        <line x1="66" y1="174" x2="486" y2="174" stroke="#dfe4ec"/>
+        <path d="M66 42 L206 88 L346 138 L486 178 L486 174 L66 174 Z" fill="url(#lpArea)"/>
+        <polyline points="66,42 206,88 346,138 486,178" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#fff" stroke="#2563eb" stroke-width="3.5">
+         <circle cx="66" cy="42" r="6"/><circle cx="206" cy="88" r="6"/><circle cx="346" cy="138" r="6"/><circle cx="486" cy="178" r="6"/>
+        </g>
+        <g font-size="15" fill="#5b6472" text-anchor="middle">
+         <text x="66" y="202">ج۱</text><text x="206" y="202">ج۲</text><text x="346" y="202">ج۳</text><text x="486" y="202">ج۴</text>
+        </g>
+        <text x="56" y="24" font-size="12" fill="#8a94a6" text-anchor="end">cm²</text>
+       </svg>
+      </figure>
+
+      <div class="lp-shot__metrics">
+       <div class="lp-metric"><b>32.0 mm</b><span>طول</span></div>
+       <div class="lp-metric"><b>20.5 mm</b><span>عرض</span></div>
+       <div class="lp-metric"><b>4.42 cm²</b><span>مساحت</span></div>
+      </div>
+
+      <div class="lp-shot__foot">
+       <span class="status status--ok">تأییدشده توسط درمانگر</span>
+       <span>TIMES و BWAT ثبت شد</span>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-proof" aria-label="خلاصهٔ محصول در یک نگاه">
+  <div class="lp-container lp-proof__grid">
+   <div class="lp-proof__item"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><div><b>بدون نصب</b><span>روی مرورگر گوشی، تبلت و رایانه</span></div></div>
+   <div class="lp-proof__item"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg><div><b>TIMES و BWAT و ابزارهای شخصی‌سازی‌شده</b><span>ارزیابی استاندارد، در همان جلسهٔ درمان</span></div></div>
+   <div class="lp-proof__item"><svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg><div><b>PDF، Excel و فاکتور</b><span>گزارش و فاکتور خدمات آماده برای بیمار و بیمه</span></div></div>
+   <div class="lp-proof__item"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><div><b>یک لینک</b><span>دسترسی بیمار و همراه، بدون ساخت حساب</span></div></div>
+  </div>
+ </section>
+
+ <section class="lp-section" id="features">
+  <div class="lp-container">
+   <div class="lp-head">
+    <span class="lp-eyebrow">قابلیت‌ها</span>
+    <h2>ابزار کار روزمرهٔ تیم درمان زخم</h2>
+    <p>پذیرش و پرونده، ارزیابی استاندارد، ثبت جلسه، روند بهبود و گزارش — همه در یک محیط کاری واحد و سازگار با موبایل.</p>
+   </div>
+   <div class="lp-grid-3">
+    <article class="lp-card">
+     <span class="lp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg></span>
+     <h3>پروندهٔ یکپارچهٔ بیمار</h3>
+     <p>پذیرش، سوابق پزشکی، رضایت‌نامه، اسناد پاراکلینیکال و چند زخم مستقل برای یک بیمار؛ همه در یک پرونده و در دسترس کل تیم درمان.</p>
+     <span class="lp-card__tag">پرونده، جلسات و تصاویر به هم متصل‌اند</span>
+    </article>
+    <article class="lp-card">
+     <span class="lp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-file-text"/></svg></span>
+     <h3>ارزیابی استاندارد زخم</h3>
+     <p>فرم TIMES و پرسش‌نامهٔ BWAT در همان جلسهٔ درمان تکمیل می‌شوند؛ امتیاز کل، درصد بافت‌ها و وضعیت ترشحات یک‌جا ثبت و محاسبه می‌شود.</p>
+     <span class="lp-card__tag">بدون فرم کاغذی جداگانه</span>
+    </article>
+    <article class="lp-card">
+     <span class="lp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-camera"/></svg></span>
+     <h3>اسکنر ابعاد زخم</h3>
+     <p>با عکس‌برداری از زخم در کنار برچسب کالیبراسیون، مرز زخم تشخیص داده می‌شود و طول، عرض و مساحت به‌صورت خودکار محاسبه می‌شود؛ درمانگر مرز را با دستگیره‌های ویرایش اصلاح و عدد را تأیید می‌کند.</p>
+     <span class="lp-card__tag">برچسب کالیبراسیون، مبنای اندازه‌گیری است؛ هر عدد پیشنهادی و قابل اصلاح</span>
+    </article>
+    <article class="lp-card">
+     <span class="lp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-trend"/></svg></span>
+     <h3>روند و مقایسهٔ تصویری</h3>
+     <p>نمودار مساحت، امتیاز BWAT و درصد بافت‌ها در طول درمان؛ گالری هر زخم و مقایسهٔ دو جلسه کنار هم، با درصد تغییر و تاریخ.</p>
+     <span class="lp-card__tag">تصمیم بر پایهٔ تغییرات واقعی</span>
+    </article>
+    <article class="lp-card">
+     <span class="lp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-printer"/></svg></span>
+     <h3>گزارش، فاکتور و گزارش مالی</h3>
+     <p>گزارش پرونده، جلسه، روند و مقایسهٔ تصاویر به PDF و Excel؛ فاکتور خدمات ارائه‌شده و گزارش مالی آمادهٔ ارائه به بیمار و بیمه؛ چیدمان فارسی، تاریخ شمسی و چاپ A4 با ضمیمهٔ تصاویر زخم.</p>
+     <span class="lp-card__tag">آمادهٔ ارائه به بیمار، بیمه و بایگانی مرکز</span>
+    </article>
+    <article class="lp-card">
+     <span class="lp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-file-text"/></svg></span>
+     <h3>گزارش حرفه‌ای برای پزشک معالج و پزشک مشاور</h3>
+     <p>خلاصهٔ پرونده، نتایج ارزیابی TIMES و BWAT، روند بهبود و مقایسهٔ تصاویر جلسات در یک گزارش ساخت‌یافته و قابل استناد برای پزشک معالج و پزشک مشاور؛ آمادهٔ چاپ یا ارسال به‌صورت PDF.</p>
+     <span class="lp-card__tag">برای ویزیت، مشاوره و کمیتهٔ بالینی</span>
+    </article>
+    <article class="lp-card">
+     <span class="lp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-link"/></svg></span>
+     <h3>دسترسی بیمار با یک لینک</h3>
+     <p>بیمار یا همراه، آموزش‌های مراقبتی و یادآوری‌های مراقبتی، نوبت بعد و شمارهٔ تماس مرکز را در یک صفحهٔ ساده و فقط‌خواندنی می‌بیند.</p>
+     <span class="lp-card__tag">بدون حساب کاربری، قابل ابطال</span>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-section lp-section--soft" id="why">
+  <div class="lp-container">
+   <div class="lp-head">
+    <span class="lp-eyebrow">چرا HealMe</span>
+    <h2>از کاغذ و حافظهٔ تیم، تا پروندهٔ قابل استناد</h2>
+    <p>ارزش اصلی، در تفاوت میان «پرونده‌ای که هست» و «پرونده‌ای که می‌شود به آن استناد کرد» است.</p>
+   </div>
+   <div class="lp-compare">
+    <article class="lp-compare__col lp-compare__col--new">
+     <h3 class="lp-compare__head">با HealMe</h3>
+     <ul class="lp-compare__list">
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>یک پروندهٔ واحد با تمام جلسات، تصاویر و اسناد</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>اعداد ثبت‌شده در هر جلسه و روند قابل مقایسه</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>گزارش حرفه‌ای برای پزشک معالج و پزشک مشاور در هر مرحله از درمان</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>سابقهٔ روشن از اینکه چه کسی، چه زمانی، چه چیزی را ثبت کرد</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>چند مرکز و هوم‌کر در یک حساب، با داده‌های جدا از هم</li>
+     </ul>
+    </article>
+    <article class="lp-compare__col lp-compare__col--now">
+     <h3 class="lp-compare__head">بدون یک پروندهٔ یک‌دست</h3>
+     <ul class="lp-compare__list">
+      <li>کاغذ، عکس‌های پراکنده در گوشی‌ها و فایل‌های بی‌نام</li>
+      <li>اندازه‌گیری‌های متفاوت در هر مراجعه و بدون ثبت تغییرات</li>
+      <li>تهیهٔ دستی گزارش برای پزشک معالج در پایان درمان</li>
+      <li>پاسخ به «این بیمار چه شد؟» تنها با حافظهٔ تیم</li>
+     </ul>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-section" id="trust">
+  <div class="lp-container">
+   <div class="lp-head lp-head--center">
+    <span class="lp-eyebrow">امنیت و داده</span>
+    <h2>دادهٔ بالینی، سخت‌گیرانه نگه داشته می‌شود</h2>
+    <p>پروندهٔ بیمار، سرمایهٔ حرفه‌ای مرکز شماست؛ دسترسی به آن قاعده دارد و تغییرش ردپا می‌گذارد.</p>
+   </div>
+   <div class="lp-checks">
+    <div class="lp-check"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><b>جداسازی دادهٔ هر مرکز</b><span>هیچ تیمی پروندهٔ مرکز دیگر را نمی‌بیند</span></div></div>
+    <div class="lp-check"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><div><b>دسترسی نقش‌محور</b><span>هر نقش فقط آنچه برای کارش لازم است می‌بیند</span></div></div>
+    <div class="lp-check"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg><div><b>سابقهٔ کامل و غیرقابل تغییر فعالیت‌ها</b><span>هر مشاهده، ثبت و اصلاح در سابقه می‌ماند</span></div></div>
+    <div class="lp-check"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><div><b>ثبت نهایی، قابل ویرایش درجا نیست</b><span>تغییر بعدی فقط با اصلاحیه، دلیل و حفظ نسخهٔ قبل</span></div></div>
+    <div class="lp-check"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><b>نگهداری بلندمدت پرونده</b><span>تا ۱۰ سال پس از آخرین مراجعه، بدون حذف فیزیکی</span></div></div>
+    <div class="lp-check"><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg><div><b>رضایت، حریم خصوصی و تصاویر</b><span>استفادهٔ پژوهشی فقط با رضایت ثبت‌شده و ناشناس؛ تصاویر در فضای ذخیرهٔ امن و جدا از پایگاه داده</span></div></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-infra" aria-label="زیرساخت داخلی">
+  <div class="lp-container lp-infra__in">
+   <svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>
+   <div>
+    <b>روی زیرساخت داخلی، مستقل از اینترنت بین‌الملل</b>
+    <span>سرور، ذخیره‌سازی و پیامک از سرویس‌های داخلی تأمین می‌شود؛ دسترسی به پرونده‌ها با قطع اینترنت بین‌الملل متوقف نمی‌شود.</span>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-section" aria-labelledby="roadmap-title">
+  <div class="lp-container">
+   <div class="lp-head">
+    <span class="lp-eyebrow">مسیر محصول</span>
+    <h2 id="roadmap-title">امروز قابل استفاده، فردا گسترده‌تر</h2>
+    <p>HealMe بر پایهٔ پرونده و دادهٔ ساختاریافته ساخته شده تا رشد آن، بازنویسی سیستم را لازم نکند.</p>
+   </div>
+   <div class="lp-road">
+    <article class="lp-road__card lp-road__card--now">
+     <span class="lp-road__stage">اکنون</span>
+     <h3>پروندهٔ تخصصی زخم</h3>
+     <p>پذیرش و سوابق، فرم‌های TIMES و BWAT، ثبت جلسات، تصاویر و اندازه‌گیری، روند بهبود، گزارش‌ها، دسترسی بیمار و چند مرکز در یک حساب.</p>
+    </article>
+    <article class="lp-road__card">
+     <span class="lp-road__stage">نسخهٔ بعد</span>
+     <h3>ابزارهای مدیریت مرکز</h3>
+     <p>داشبورد مدیریتی و مدیریت کاربران و نقش‌ها از داخل محصول، نصب روی صفحهٔ اصلی گوشی و کارکرد روان‌تر در محل بیمار.</p>
+    </article>
+    <article class="lp-road__card">
+     <span class="lp-road__stage">آینده</span>
+     <h3>تحلیل و اتصال</h3>
+     <p>برگهٔ مشاوره و ارجاع، تحلیل هوشمند بافت و هشدار روند نامطلوب، سنجش عمق و حجم، و اتصال به سیستم‌های اطلاعات بیمارستانی.</p>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-section lp-section--tight">
+  <div class="lp-container">
+   <div class="lp-head">
+    <span class="lp-eyebrow">مناسب برای</span>
+    <h2>یک محصول، چند محیط مراقبت</h2>
+   </div>
+   <div class="lp-aud">
+    <article class="lp-aud__card">
+     <h3><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>کلینیک‌های تخصصی زخم</h3>
+     <p>از پذیرش تا گزارش: پرونده، جلسات پانسمان، ارزیابی BWAT و خروجی برای پزشک معالج — با چند درمانگر و دسترسی تفکیک‌شده.</p>
+    </article>
+    <article class="lp-aud__card">
+     <h3><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>مراقبت در منزل</h3>
+     <p>ثبت جلسه در محل بیمار با همان گوشی؛ پرونده و تصاویر در همان مرکز دیده می‌شود و روند درمان پیگیری می‌شود.</p>
+    </article>
+    <article class="lp-aud__card">
+     <h3><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg>بیمارستان و درمانگاه</h3>
+     <p>پیگیری زخم‌های بستری و سرپایی، مقایسهٔ جلسات و گزارش قابل ارائه در کمیتهٔ بالینی؛ برای تیم‌های پژوهشی، نمای ناشناس.</p>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-section lp-section--soft" id="faq">
+  <div class="lp-container">
+   <div class="lp-head lp-head--center">
+    <span class="lp-eyebrow">پرسش‌های رایج</span>
+    <h2>چیزهایی که پیش از خرید پرسیده می‌شود</h2>
+   </div>
+   <div class="lp-faq">
+    <details>
+     <summary>برای استفاده به چه چیزی نیاز داریم؟</summary>
+     <p>یک مرورگر به‌روز روی گوشی، تبلت یا رایانه. اپلیکیشن نصب نمی‌شود و روی Safari آیفون و Chrome اندروید کار می‌کند؛ ورود بیماران را کارکنان مرکز انجام می‌دهند.</p>
+    </details>
+    <details>
+     <summary>چطور مطمئن باشیم اعداد قابل استنادند؟</summary>
+     <p>هیچ عددی خودکار نهایی نمی‌شود: نتیجه در همان جلسه ثبت می‌شود، درمانگر آن را بازبینی و تأیید می‌کند و تا آن لحظه «پیشنهادی» است. در نمودار و گزارش‌ها فقط مقادیر تأییدشده استفاده می‌شود و اصلاح هر عدد، نسخهٔ قبلی را حفظ می‌کند.</p>
+    </details>
+    <details>
+     <summary>عمق یا حجم زخم هم سنجیده می‌شود؟</summary>
+     <p>در نسخهٔ فعلی تمرکز روی سطح زخم است: طول، عرض و مساحت و تغییرات آن در طول درمان. سنجش عمق و حجم در نقشهٔ راه توسعه قرار دارد.</p>
+    </details>
+    <details>
+     <summary>دسترسی بیمار چطور است؟</summary>
+     <p>بیمار یا همراه یک لینک اختصاصی می‌گیرد و فقط یادآوری‌های مراقبتی، نوبت بعد و شمارهٔ تماس مرکز را می‌بیند؛ بدون حساب کاربری و بدون رمز. لینک قابل ابطال است و با پایان درمان قطع می‌شود.</p>
+    </details>
+    <details>
+     <summary>داشبورد مدیریتی و مدیریت کاربران داریم؟</summary>
+     <p>در نسخهٔ فعلی، گزارش‌های مدیریتی (مصرف پانسمان، عملکرد درمانگران و آمار مرکز) در صفحهٔ گزارش‌ها ارائه می‌شود و ایجاد یا تغییر حساب کارکنان توسط تیم پروژه انجام می‌شود. داشبورد و مدیریت کاربران از داخل محصول در نسخهٔ ۱.۱ اضافه می‌شوند.</p>
+    </details>
+    <details>
+     <summary>اگر اینترنت بین‌الملل قطع شود، سرویس از کار می‌افتد؟</summary>
+     <p>نه. سرویس روی زیرساخت داخلی اجرا می‌شود و به سرویس خارجی وابسته نیست؛ برای این سناریو، مسیر پشتیبان و رویهٔ عملیاتی هم در نظر گرفته شده است.</p>
+    </details>
+   </div>
+  </div>
+ </section>
+
+ <section class="lp-cta" id="demo">
+  <div class="lp-container lp-cta__in">
+   <div>
+    <h2>یک پروندهٔ نمونه را ببینید، بعد تصمیم بگیرید</h2>
+    <p>دموی کوتاه با پروندهٔ نمایشی: از پذیرش و ثبت جلسه تا روند بهبود و گزارش چاپی — بدون نیاز به نصب چیزی.</p>
+   </div>
+   <div class="lp-cta__actions">
+    <a class="lp-btn lp-btn--primary lp-btn--lg" href="mailto:demo@healme.ir?subject=درخواست%20دمو%20HealMe">درخواست دمو</a>
+    <a class="lp-btn lp-btn--outline lp-btn--lg" href="#demo">دیدن نمونه</a>
+   </div>
+  </div>
+ </section>
+
+</main>
+
+<footer class="lp-foot">
+ <div class="lp-container">
+  <div class="lp-foot__grid">
+   <div>
+    <a class="lp-brand" href="./" aria-label="HealMe">
+     <span class="lp-brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-logo"/></svg></span>
+     <span>HealMe<small>پروندهٔ الکترونیک تخصصی زخم</small></span>
+    </a>
+    <p style="margin-top:1rem;font-size:.9375rem;color:var(--c-muted);max-width:22rem">پروندهٔ الکترونیک تخصصی زخم برای کلینیک‌ها، مراکز مراقبت در منزل و بیمارستان‌ها؛ فارسی، راست‌به‌چپ و مستقل از زیرساخت خارجی.</p>
+   </div>
+   <div>
+    <h3>محصول</h3>
+    <ul>
+     <li><a href="#features">قابلیت‌ها</a></li>
+     <li><a href="#why">چرا HealMe</a></li>
+     <li><a href="#trust">امنیت و داده</a></li>
+     <li><a href="#faq">پرسش‌های رایج</a></li>
+    </ul>
+   </div>
+   <div>
+    <h3>دسترسی سریع</h3>
+    <ul>
+     <li><a href="#demo">ورود کارکنان</a></li>
+     <li><a href="#demo">نمونهٔ فهرست بیماران</a></li>
+     <li><a href="#demo">درخواست دمو</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="lp-foot__bottom">
+   <span>© ۱۴۰۵ HealMe — تصاویر و داده‌های این صفحه نمایشی است.</span>
+   <span>HealMe نام موقت است و پیش از عرضهٔ نهایی تثبیت می‌شود.</span>
+  </div>
+ </div>
+</footer>
+
+</body>
+</html>
